@@ -28,4 +28,4 @@ Building reproducible cloud infrastructure, automated Linux baselines, pull-base
 
 ### 📫 Connect
 * **Location:** Stockholm, Sweden (Open to Cloud / DevOps / Platform / SRE roles)
-* **GitHub:** [@karimalchatti](https://github.com)
+* **GitHub:** [@karimalchatti](https://github.comkarimalchatti)
