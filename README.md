@@ -18,14 +18,14 @@ Building reproducible cloud infrastructure, automated Linux baselines, pull-base
 
 | Project | Stack | What It Solves |
 | :--- | :--- | :--- |
-| **[terraform-aws-k3s-cloud-infra](https://https://github.com/terraform-aws-k3s-cloud-infra)** | Terraform, AWS (`eu-north-1`), FinOps | Provisions isolated VPC networking, dynamic IP-restricted Security Groups, and Free-Tier `m7i-flex.large` (`8 GiB RAM`) compute for on-demand `k3s` clusters. |
-| **[ansible-homelab-automation](https://https://github.com/ansible-homelab-automation)** | Ansible, Ubuntu, UFW, SSH | Idempotent playbooks (`migrate_node.yml`) that harden fresh Linux servers and deploy `k3s`, Helm, and workloads with zero manual SSH setup. |
-| **[k3s-helm-gitops-capstone](https://https://github.com/k3s-helm-gitops-capstone)** | Kubernetes, Helm, ArgoCD, GitHub Actions | End-to-end GitOps application delivery featuring custom Helm charts, liveness/readiness probes, CI linting, and automated ArgoCD reconciliation. |
-| **[k8s-observability-and-chaos-rcas](https://https://github.com/k8s-observability-and-chaos-rcas)** | Prometheus, Grafana, `k9s`, SRE | Reproducible chaos experiments (`OOMKilled` Exit Code 137, zero-endpoint Service selector drift, failing `livenessProbe`) with forensic RCA post-mortems. |
-| **[linux-devops-toolbox](https://https://github.com/linux-devops-toolbox)** | Bash, Linux, Systemd, Networking | Diagnostic scripts and operational runbooks for automated health checks, port/firewall auditing, and incident triage. |
+| **[terraform-aws-k3s-cloud-infra](https://github.com/terraform-aws-k3s-cloud-infra)** | Terraform, AWS (`eu-north-1`), FinOps | Provisions isolated VPC networking, dynamic IP-restricted Security Groups, and Free-Tier `m7i-flex.large` (`8 GiB RAM`) compute for on-demand `k3s` clusters. |
+| **[ansible-homelab-automation](https://github.com/ansible-homelab-automation)** | Ansible, Ubuntu, UFW, SSH | Idempotent playbooks (`migrate_node.yml`) that harden fresh Linux servers and deploy `k3s`, Helm, and workloads with zero manual SSH setup. |
+| **[k3s-helm-gitops-capstone](https://github.com/k3s-helm-gitops-capstone)** | Kubernetes, Helm, ArgoCD, GitHub Actions | End-to-end GitOps application delivery featuring custom Helm charts, liveness/readiness probes, CI linting, and automated ArgoCD reconciliation. |
+| **[k8s-observability-and-chaos-rcas](https://github.com/k8s-observability-and-chaos-rcas)** | Prometheus, Grafana, `k9s`, SRE | Reproducible chaos experiments (`OOMKilled` Exit Code 137, zero-endpoint Service selector drift, failing `livenessProbe`) with forensic RCA post-mortems. |
+| **[linux-devops-toolbox](https://github.com/linux-devops-toolbox)** | Bash, Linux, Systemd, Networking | Diagnostic scripts and operational runbooks for automated health checks, port/firewall auditing, and incident triage. |
 
 ---
 
 ### 📫 Connect
 * **Location:** Stockholm, Sweden (Open to Cloud / DevOps / Platform / SRE roles)
-* **GitHub:** [@karimalchatti](https://https://github.com)
+* **GitHub:** [@karimalchatti](https://github.com)
